@@ -1,3 +1,5 @@
 .idea
-data/
+conf/
 __pycache__/
+config.bat
+node_modules
