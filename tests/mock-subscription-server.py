@@ -19,8 +19,6 @@ import http.server
 import pathlib
 import socketserver
 
-import utils.transport
-import utils.session
 HTML_BODY = (
     "<html><head><title>Subscription</title></head>"
     "<body>请先登录机场后台点击开启订阅</body></html>"
